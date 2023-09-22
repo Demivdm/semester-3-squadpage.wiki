@@ -10,4 +10,4 @@ Ik heb de aangeboden materie geprobeerd eigen te maken door een code voorbeeld o
 
 ### Extra feedback voor taken.
 
-waarom heb ik gekozen voor de kampvuursessie en niet het teamcanvas, onderbouwen in portflow. Ik heb gekozen voor het kampvuursessie en niet het teamcanvas of het projectboard omdat ik bij de kampvuursessie actief bezig ben geweest met het zoeken en benoemen van verbeterpunten
+waarom heb ik gekozen voor de kampvuursessie en niet het teamcanvas, onderbouwen in portflow. Ik heb gekozen voor het kampvuursessie en niet het teamcanvas of het projectboard omdat ik bij de kampvuursessie actief bezig ben geweest met het zoeken en benoemen van verbeterpunten. Probeer dit jaar code aan een groep mensen uit te leggen.
