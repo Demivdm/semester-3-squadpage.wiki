@@ -1,6 +1,6 @@
 # Bouwen
 
-Mijn zelfgevonden materie is een code voorbeeld waarbij er 1 kaartje om wordt geflipt met Svelte. Ik heb dit eerst in mijn code gezet(LINK NAAR COMMIT). Toen ik de code op de juiste manier om de for each loop voor de members had gezet, draaide alle member tegelijk. Met behulp van Chatgpt kwam ik erachter dat ze allemaal tegelijk draaide omdat het om de hele loop heen stond. Vervolgens heb ik in javascript ook een for each loop geschreven voor het draaien van ieder kaartje. Dat heb ik gedaan door een array aan te maken (LINK NAAR ARRAY IN CODE), en een functie die de status van de kaartjes toggled naar true of false.
+Mijn zelfgevonden materie is een code voorbeeld waarbij er 1 kaartje om wordt geflipt met Svelte. Ik heb dit eerst in mijn code gezet(LINK NAAR COMMIT). Toen ik de code op de juiste manier om de for each loop voor de members had gezet, draaide alle member tegelijk. Met behulp van Chatgpt kwam ik erachter dat ze allemaal tegelijk draaide omdat het om de hele loop heen stond. Vervolgens heb ik in javascript ook een for each loop geschreven voor het draaien van ieder kaartje. Dat heb ik gedaan door een [array](https://github.com/Maaike0904/your-tribe-for-life-squad-page/blob/180d2c94d0fef04340179ad5d382122a0e8c15cd/src/lib/slices/Members/index.svelte#L6) aan te maken, en een functie die de status van de kaartjes toggled naar true of false.
 
 ## Bronnen
 
