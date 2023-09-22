@@ -7,3 +7,7 @@ Tijdens de kampvuursessie(LINK NAAR KAMPVUUR SESSIE) hebben ik samen met mijn gr
 **L: Maakt aangeboden en zelf gevonden materie eigen eigen, gebruikt dit bij de leertaken, deelt ervaring binnen de squad en leert van anderen.**
 
 Ik heb de aangeboden materie geprobeerd eigen te maken door een code voorbeeld op te zoeken en uitleg bij de code te schrijven. Verder heb ik gespeeld met de code door eerst uit het code voorbeeld te knippen en te plakken en te kijken hoe het werkt. Op het begin draaide alle kaartjes tegelijk. Maar ik kwam er al snel achter dat dit kwam door de for each loop die alle members ophaalde. Nadat ik de code beter begreep heb ik geprobeerd de code aan te passen om de kaartjes individueel te laten werken. Dit is goede bewijslast omdat ik zelf heb opgezocht hoe ik met Svelte animaties de kaartjes kon omdraaien. Ik heb deze informatie gebruikt bij de het draaien van de kaartjes op de squadpage. Verder heb ik bij de code en in de wiki van het groepje een uitleg geschreven over hoe het werkt. De volgende keer zou ik meer tijd kunnen nemen om de code in persoon uit te leggen aan mijn groepsgenoten, zodat ik kan checken of ze ook echt alles snappen (en of ik echt alles snap).
+
+### Extra feedback voor taken.
+
+waarom heb ik gekozen voor de kampvuursessie en niet het teamcanvas.
